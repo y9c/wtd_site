@@ -1,0 +1,97 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "directions": "Research & Team",
+    "platform": "Technology Platform",
+    "center": "Transformation Center",
+    "news": "News",
+    "recruit": "Recruitment"
+  },
+  "about": {
+    "intro": "Institute Introduction",
+    "introContent": "Shanghai Wutong Island Life Sciences Research Institute is a new type of R&D institution committed to building a world-class biomacromolecule and functional innovation center. The institute is driven by \"basic research + achievement transformation\", focusing on the important role of RNA and its modifications in embryonic development, plant development, immunity and disease processes.",
+    "model": "Construction Model",
+    "modelContent": "The institute adopts a dual-driven model of \"basic research + achievement transformation\", relying on Shanghai cooperative universities and incubation platforms to conduct strategic, original, and forward-looking research, achieving theoretical innovation breakthroughs in life regulation mechanisms.",
+    "org": "Organization",
+    "orgContent": "The institute has established a sound organizational mechanism, including academic committees and management committees, to ensure efficient operation and continuous improvement of research quality.",
+    "history": "Milestones",
+    "historyContent": "Since its establishment, the institute has made important progress in scientific research innovation, talent cultivation, and achievement transformation, making positive contributions to the development of life sciences."
+  },
+  "center": {
+    "drugTarget": "Drug Target Collaborative Innovation Center",
+    "drugTargetDesc": "The Drug Target Collaborative Innovation Center is committed to discovering and validating new drug targets, promoting the research and transformation of innovative drugs.",
+    "plantSynbio": "Plant Synthetic Biology Transformation Center",
+    "plantSynbioDesc": "The Plant Synthetic Biology Transformation Center focuses on the research and application of plant synthetic biology technology, promoting innovative development in agriculture and biotechnology."
+  },
+  "directions": {
+    "research": "Research Directions",
+    "targetingDesc": "Research on technologies and applications of targeted biomacromolecules, developing new biomacromolecule drugs and diagnostic tools.",
+    "animalDesc": "Research on molecular regulatory mechanisms in animal development, revealing the mysteries of life development.",
+    "immuneDesc": "Research on molecular regulatory mechanisms of the immune system, exploring the pathogenesis and treatment methods of immune-related diseases.",
+    "plantDesc": "Research on molecular regulatory mechanisms of plant development, promoting the development of agricultural biotechnology."
+  },
+  "platform": {
+    "description": "The institute has advanced technology platforms that provide strong support for scientific research.",
+    "item1": "Molecular Biology Platform",
+    "item1Desc": "Provides molecular biology technical services such as gene cloning, protein expression, and cell culture.",
+    "item2": "Bioinformatics Platform",
+    "item2Desc": "Provides bioinformatics analysis services such as genomics, transcriptomics, and proteomics.",
+    "item3": "Translational Medicine Platform",
+    "item3Desc": "Provides translational medicine services such as drug screening, efficacy evaluation, and clinical trials."
+  },
+  "recruit": {
+    "description": "We welcome outstanding scientific research talents to join our team and jointly promote the development of life sciences.",
+    "position1": "Researcher/Associate Researcher",
+    "position1Desc": "Requires a Ph.D. degree, rich research experience in related fields, and the ability to independently conduct scientific research.",
+    "position2": "Postdoctoral Fellow",
+    "position2Desc": "Requires a Ph.D. degree, research direction related to the institute's key areas, and good scientific research capabilities.",
+    "position3": "Research Assistant",
+    "position3Desc": "Requires a master's degree or above, assists researchers in scientific research work, and has good teamwork spirit."
+  },
+  "home": {
+    "title": "Shanghai Wutong Island Life Sciences Research Institute",
+    "subtitle": "Shanghai Wutong Island Life Sciences Research Institute is a new type of R&D institution aiming to build a world-class biomacromolecule and functional innovation center. Driven by \"basic research + achievement transformation\", we are committed to cutting-edge research in cell fate regulation, animal and plant development, immune engineering, targeted biomacromolecule technology, etc., building leading technology platforms and creating an accelerator for life science industry and talent development.",
+    "description": "Focusing on the important role of RNA and its modifications in embryonic development, plant development, immunity and disease processes, relying on Shanghai cooperative universities and incubation platforms, we conduct strategic, original, and forward-looking research to achieve theoretical innovation breakthroughs in life regulation mechanisms.",
+    "learnMore": "Learn More",
+    "researchDirection": "研究方向",
+    "researchDirectionEn": "RESEARCH DIRECTION",
+    "researchAreas": {
+      "targeting": "Technologies and Applications of Targeted Biomacromolecules",
+      "animal": "Molecular Regulation of Animal Development",
+      "immune": "Molecular Regulation of Immunity and Disease",
+      "plant": "Molecular Regulation of Plant Development"
+    },
+    "news": "前沿动态",
+    "newsEn": "NEWS",
+    "progress": "科研进展",
+    "progressTitle": "Nature | Shanghai Wutong Island Life Sciences Research Institute Dual-appointed Professor Xu Yanhui's Team Reveals RNA Polymerase III Transcription Initiation Dynamic Process",
+    "progressDate": "2025-06-27",
+    "progressViews": "430"
+  },
+  "footer": {
+    "copyright": "Shanghai Wutong Island Life Sciences Research Institute",
+    "address": "Floors 3, 5, 6, Building R01, No. 88 Zhangjiang Road, Shanghai",
+    "email": "sycamore@srils.ac.cn",
+    "phone": "Phone",
+    "icp": "Shanghai ICP No. XXXXXXX",
+    "poweredBy": "This website is powered by Alibaba Cloud computing and security services",
+    "ipv6": "This website supports IPv6",
+    "wanwang": "Powered by 万网"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "messageTitle": "Message Title",
+    "phoneEmail": "Phone/Email",
+    "messageContent": "Message Content",
+    "verificationCode": "Verification Code",
+    "submit": "Submit",
+    "address": "Address:",
+    "email": "Email:"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Failed to load",
+    "chinese": "简体中文"
+  }
+}

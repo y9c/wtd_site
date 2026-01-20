@@ -1,0 +1,145 @@
+.directions-page {
+  min-height: calc(100vh - 200px);
+  width: 100%;
+  min-width: 1300px;
+  background-color: #fff;
+}
+
+.directions-loading {
+  text-align: center;
+  padding: 60px 20px;
+  font-size: 18px;
+  color: #666;
+  font-family: Tahoma, 'Noto Sans CJK', sans-serif;
+}
+
+/* Breadcrumbs */
+.breadcrumb-container {
+  width: 100%;
+  background-color: #f9f9f9;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.breadcrumb-inner {
+  width: 1300px;
+  margin: 0 auto;
+  padding: 15px 0;
+  font-size: 14px;
+  color: #666;
+  font-family: 'Source Han Sans CN', 'Noto Sans CJK', Tahoma, sans-serif;
+}
+
+.breadcrumb-item a {
+  color: #666;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.breadcrumb-item a:hover {
+  color: #00a54f;
+}
+
+.breadcrumb-separator {
+  margin: 0 10px;
+  color: #999;
+}
+
+.breadcrumb-item.current {
+  color: #999;
+}
+
+/* Main Content */
+.directions-section {
+  padding: 40px 0 60px;
+}
+
+.directions-container {
+  width: 1300px;
+  margin: 0 auto;
+}
+
+.teams-list {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.team-item {
+  border-bottom: 1px dashed #e5e5e5;
+  padding-bottom: 30px;
+}
+
+.team-item:last-child {
+  border-bottom: none;
+}
+
+.team-name {
+  font-family: 'Source Han Sans CN', 'Noto Sans CJK', Tahoma, sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333;
+  margin: 0 0 15px 0;
+  padding-left: 10px;
+  border-left: 4px solid #00a54f;
+  line-height: 1.2;
+}
+
+.team-details {
+  padding-left: 15px;
+}
+
+.team-leader-info {
+  margin-bottom: 10px;
+  font-family: 'Source Han Sans CN', 'Noto Sans CJK', Tahoma, sans-serif;
+  font-size: 16px;
+  color: #333;
+}
+
+.leader-label {
+  font-weight: bold;
+}
+
+.leader-name {
+  margin-right: 10px;
+  font-weight: bold;
+}
+
+.leader-title {
+  color: #666;
+  font-size: 14px;
+}
+
+.team-description {
+  font-family: 'Source Han Sans CN', 'Noto Sans CJK', Tahoma, sans-serif;
+  font-size: 14px;
+  line-height: 1.8;
+  color: #666;
+  text-align: justify;
+  margin-bottom: 10px;
+}
+
+.team-date {
+  font-size: 12px;
+  color: #999;
+  text-align: right;
+  margin-top: 10px;
+}
+
+@media (max-width: 1400px) {
+  .directions-container,
+  .breadcrumb-inner {
+    width: 100%;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .team-name {
+    font-size: 18px;
+  }
+  
+  .team-leader-info {
+    font-size: 14px;
+  }
+}

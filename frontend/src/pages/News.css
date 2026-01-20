@@ -1,0 +1,146 @@
+.news-page {
+  min-height: calc(100vh - 200px);
+  width: 100%;
+  min-width: 1300px;
+  background-color: rgb(255, 255, 255);
+}
+
+.news-loading {
+  text-align: center;
+  padding: 60px 20px;
+  font-size: 18px;
+  color: #666;
+  font-family: Tahoma, 'Noto Sans CJK', sans-serif;
+}
+
+.news-section {
+  padding: 60px 20px;
+  background-color: #fff;
+}
+
+.news-container {
+  width: 1300px;
+  margin: 0 auto;
+}
+
+.page-title {
+  font-family: 'Source Han Sans CN', 'Noto Sans CJK', Tahoma, sans-serif;
+  text-align: center;
+  font-size: 32px;
+  font-weight: normal;
+  margin: 0 0 40px 0;
+  color: #333333;
+  line-height: 1.5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.title-chinese {
+  font-size: 32px;
+  font-weight: normal;
+}
+
+.title-english {
+  font-size: 16px;
+  font-weight: normal;
+  color: #666;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.news-list {
+  display: grid;
+  gap: 20px;
+}
+
+.news-item {
+  padding: 0;
+  background-color: #fff;
+  border-radius: 4px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  overflow: hidden;
+}
+
+.news-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+.news-link {
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+}
+
+.news-image-wrapper {
+  width: 293px;
+  height: 200px;
+  flex-shrink: 0;
+  overflow: hidden;
+  background-color: #f0f0f0;
+}
+
+.news-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.news-content {
+  flex: 1;
+  padding: 25px;
+}
+
+.news-title {
+  font-family: 'Source Han Sans CN', 'Noto Sans CJK', Tahoma, sans-serif;
+  font-size: 20px;
+  font-weight: normal;
+  margin: 0 0 12px 0;
+  color: #333333;
+  line-height: 1.5;
+}
+
+.news-link:hover .news-title {
+  color: #00a54f;
+}
+
+.news-meta {
+  display: flex;
+  gap: 20px;
+  font-family: Tahoma, sans-serif;
+  font-size: 14px;
+  color: #666;
+}
+
+.news-date,
+.news-views {
+  display: inline-block;
+}
+
+@media (max-width: 1400px) {
+  .news-container {
+    width: 100%;
+    max-width: 1300px;
+    padding: 0 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .news-page {
+    min-width: auto;
+  }
+  
+  .page-title {
+    font-size: 24px;
+  }
+  
+  .title-english {
+    font-size: 12px;
+  }
+}

@@ -1,0 +1,93 @@
+.center-page {
+  min-height: calc(100vh - 200px);
+  width: 100%;
+  min-width: 1300px;
+  background-color: rgb(255, 255, 255);
+}
+
+.center-loading {
+  text-align: center;
+  padding: 60px 20px;
+  font-size: 18px;
+  color: #666;
+  font-family: Tahoma, 'Noto Sans CJK', sans-serif;
+}
+
+.center-section {
+  padding: 60px 20px;
+  background-color: #fff;
+}
+
+.center-container {
+  width: 1300px;
+  margin: 0 auto;
+}
+
+.page-title {
+  font-family: 'Source Han Sans CN', 'Noto Sans CJK', Tahoma, sans-serif;
+  font-size: 36px;
+  font-weight: normal;
+  margin: 0 0 50px 0;
+  color: #333333;
+  text-align: center;
+}
+
+.center-subsection {
+  margin-bottom: 60px;
+  padding: 40px;
+  background-color: #f9f9f9;
+  border-radius: 4px;
+}
+
+.center-subsection:last-child {
+  margin-bottom: 0;
+}
+
+.section-title {
+  font-family: 'Source Han Sans CN', 'Noto Sans CJK', Tahoma, sans-serif;
+  font-size: 28px;
+  font-weight: normal;
+  margin: 0 0 25px 0;
+  color: #333333;
+  text-align: left;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #00a54f;
+}
+
+.section-content {
+  font-family: 'Source Han Sans CN', 'Noto Sans CJK', Tahoma, sans-serif;
+  font-size: 16px;
+  line-height: 1.8;
+  color: #000000;
+  text-align: left;
+}
+
+.section-content p {
+  margin: 0 0 20px 0;
+}
+
+@media (max-width: 1400px) {
+  .center-container {
+    width: 100%;
+    max-width: 1300px;
+    padding: 0 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .center-page {
+    min-width: auto;
+  }
+  
+  .page-title {
+    font-size: 28px;
+  }
+  
+  .section-title {
+    font-size: 24px;
+  }
+  
+  .center-subsection {
+    padding: 20px;
+  }
+}

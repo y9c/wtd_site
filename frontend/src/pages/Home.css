@@ -1,0 +1,309 @@
+.home-page {
+  min-height: calc(100vh - 200px);
+  width: 100%;
+  min-width: 1300px;
+  background-color: rgb(255, 255, 255);
+}
+
+.home-loading,
+.home-error {
+  text-align: center;
+  padding: 60px 20px;
+  font-size: 18px;
+  color: #666;
+  font-family: Tahoma, 'Noto Sans CJK', sans-serif;
+}
+
+/* Hero/Banner Section - 深绿色背景 rgb(39, 78, 19) */
+.hero-section {
+  background-color: rgb(39, 78, 19);
+  color: #ffffff;
+  padding: 0;
+  text-align: center;
+  position: relative;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 465px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(39, 78, 19, 0.6);
+  z-index: 1;
+}
+
+.hero-container {
+  width: 1300px;
+  margin: 0 auto;
+  padding: 80px 20px;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-title {
+  font-family: 'Source Han Sans CN', 'Noto Sans CJK', Tahoma, sans-serif;
+  font-size: 42px;
+  font-weight: normal;
+  margin: 0 0 25px 0;
+  line-height: 1.5;
+  color: #ffffff;
+  text-align: left;
+}
+
+.hero-subtitle {
+  font-family: 'Source Han Sans CN', 'Noto Sans CJK', Tahoma, sans-serif;
+  font-size: 16px;
+  margin: 0;
+  max-width: 100%;
+  line-height: 1.8;
+  color: #ffffff;
+  text-align: left;
+}
+
+/* Description Section */
+.description-section {
+  padding: 50px 20px;
+  background-color: #fff;
+}
+
+.description-container {
+  width: 1300px;
+  margin: 0 auto;
+}
+
+.description-text {
+  font-family: 'Source Han Sans CN', 'Noto Sans CJK', Tahoma, sans-serif;
+  font-size: 16px;
+  line-height: 1.8;
+  color: #000000;
+  margin: 0;
+  text-align: left;
+}
+
+/* Research Areas Section */
+.research-areas-section {
+  padding: 60px 20px;
+  background-color: #f5f5f5;
+}
+
+.research-areas-container {
+  width: 1300px;
+  margin: 0 auto;
+}
+
+.section-title {
+  font-family: 'Source Han Sans CN', 'Noto Sans CJK', Tahoma, sans-serif;
+  text-align: center;
+  font-size: 32px;
+  font-weight: normal;
+  margin: 0 0 40px 0;
+  color: #333333;
+  line-height: 1.5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.title-chinese {
+  font-size: 32px;
+  font-weight: normal;
+}
+
+.title-english {
+  font-size: 16px;
+  font-weight: normal;
+  color: #666;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.research-areas-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.research-area-card {
+  background: white;
+  border-radius: 0;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+  overflow: hidden;
+}
+
+.research-area-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+.area-image-wrapper {
+  width: 100%;
+  height: 180px;
+  overflow: hidden;
+  background-color: #f0f0f0;
+}
+
+.area-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.area-title {
+  font-family: 'Source Han Sans CN', 'Noto Sans CJK', Tahoma, sans-serif;
+  font-size: 18px;
+  font-weight: normal;
+  margin: 0;
+  padding: 20px 15px;
+  color: #333333;
+  line-height: 1.6;
+}
+
+/* Progress Section */
+.progress-section {
+  padding: 60px 20px;
+  background-color: white;
+}
+
+.progress-container {
+  width: 1300px;
+  margin: 0 auto;
+}
+
+.progress-title {
+  font-family: 'Source Han Sans CN', 'Noto Sans CJK', Tahoma, sans-serif;
+  font-size: 32px;
+  font-weight: normal;
+  margin: 0 0 30px 0;
+  color: #333333;
+  text-align: left;
+}
+
+.progress-item {
+  padding: 25px;
+  background-color: #f6f6f6;
+  border-left: 3px solid #00a54f;
+  margin-bottom: 15px;
+}
+
+.progress-item-title {
+  font-family: 'Source Han Sans CN', 'Noto Sans CJK', Tahoma, sans-serif;
+  font-size: 20px;
+  font-weight: normal;
+  margin: 0 0 12px 0;
+  color: #333333;
+  line-height: 1.5;
+}
+
+.progress-meta {
+  display: flex;
+  gap: 20px;
+  font-family: Tahoma, sans-serif;
+  font-size: 14px;
+  color: #666;
+}
+
+.progress-views,
+.progress-date {
+  display: inline-block;
+}
+
+/* News Section */
+.news-section {
+  padding: 60px 20px;
+  background-color: #f5f5f5;
+}
+
+.news-container {
+  width: 1300px;
+  margin: 0 auto;
+}
+
+.news-list {
+  display: grid;
+  gap: 20px;
+}
+
+.news-item {
+  padding: 25px;
+  background-color: white;
+  border-radius: 0;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.news-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+.news-title {
+  font-family: 'Source Han Sans CN', 'Noto Sans CJK', Tahoma, sans-serif;
+  font-size: 20px;
+  font-weight: normal;
+  margin: 0 0 12px 0;
+  color: #333333;
+  line-height: 1.5;
+}
+
+.news-meta {
+  display: flex;
+  gap: 20px;
+  font-family: Tahoma, sans-serif;
+  font-size: 14px;
+  color: #666;
+}
+
+.news-views,
+.news-date {
+  display: inline-block;
+}
+
+@media (max-width: 1400px) {
+  .research-areas-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .home-page {
+    min-width: auto;
+  }
+  
+  .hero-title {
+    font-size: 28px;
+  }
+  
+  .hero-subtitle {
+    font-size: 14px;
+  }
+  
+  .research-areas-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .section-title,
+  .progress-title {
+    font-size: 24px;
+  }
+  
+  .title-english {
+    font-size: 12px;
+  }
+  
+  .area-image-wrapper {
+    height: 150px;
+  }
+}

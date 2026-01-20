@@ -1,0 +1,254 @@
+.header {
+  background-color: #fff;
+  position: relative;
+  width: 100%;
+  min-width: 1300px;
+  box-shadow: none;
+}
+
+.header-container {
+  width: 1300px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0;
+  height: 107px;
+  position: relative;
+}
+
+.logo-section {
+  flex-shrink: 0;
+  padding-left: 3px;
+  height: 81px;
+  width: 355px;
+  display: flex;
+  align-items: center;
+  margin-top: 17px;
+  position: relative;
+  z-index: 3;
+}
+
+.logo-link {
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo-image {
+  height: 81px;
+  width: 355px;
+  object-fit: contain;
+}
+
+.logo-text {
+  font-family: Tahoma, 'Noto Sans CJK', sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #1a1a1a;
+  white-space: nowrap;
+  line-height: 1.2;
+  display: none; /* Hide text, use image only */
+}
+
+.nav-section {
+  display: flex;
+  justify-content: center;
+  height: 89px;
+  padding-top: 4px;
+  margin-left: 0;
+  width: 733px;
+  left: 458px;
+  position: absolute;
+  z-index: 1;
+}
+
+.nav-list {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+}
+
+.nav-item {
+  position: relative;
+  flex: 1;
+  height: 89px;
+  line-height: 89px;
+  text-align: center;
+  width: 14.2857142857143%;
+}
+
+.nav-item-wrapper {
+  position: relative;
+  height: 100%;
+}
+
+.nav-link {
+  display: block;
+  padding: 0 15px;
+  text-decoration: none;
+  color: #666;
+  font-family: Tahoma, sans-serif;
+  font-size: 14px;
+  font-weight: bold;
+  height: 100%;
+  line-height: 89px;
+  transition: opacity 0.4s ease;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+}
+
+.nav-link.hover {
+  display: none;
+  color: #00a54f;
+  font-weight: 400;
+}
+
+.nav-item:hover .nav-link:not(.hover) {
+  display: none;
+}
+
+.nav-item:hover .nav-link.hover {
+  display: block;
+}
+
+.nav-item.current .nav-link:not(.hover) {
+  color: #00a54f;
+  font-weight: 400;
+}
+
+.mw-iconfont {
+  display: inline-block;
+  margin-right: 4px;
+}
+
+.nav-link-text {
+  display: inline-block;
+}
+
+/* Submenu */
+.subnav {
+  display: none;
+  position: absolute;
+  top: 89px;
+  left: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  background-color: #fff;
+  width: 104px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+}
+
+.nav-item:hover .subnav {
+  display: block;
+  animation: slideDown 0.3s ease;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.subnav-item {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  background-color: #fff;
+}
+
+.subnav-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 15px;
+  height: 89px;
+  line-height: 89px;
+  text-decoration: none;
+  color: #666;
+  font-family: Tahoma, sans-serif;
+  font-size: 12px;
+  font-weight: normal;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: all 0.3s ease;
+}
+
+.subnav-link .mw-iconfont {
+  margin-right: 4px;
+}
+
+.subnav-item:hover {
+  background-color: #fff;
+}
+
+.subnav-link:hover {
+  color: #14C187;
+  font-weight: 400;
+}
+
+.language-section {
+  padding-right: 0;
+  display: flex;
+  align-items: center;
+  margin-left: 0;
+  width: 100px;
+  height: 36px;
+  left: 1198px;
+  top: 27px;
+  position: absolute;
+  z-index: 1000;
+}
+
+@media (max-width: 768px) {
+  .header {
+    min-width: auto;
+  }
+  
+  .header-container {
+    flex-direction: column;
+    height: auto;
+    padding: 10px;
+  }
+  
+  .nav-list {
+    flex-direction: column;
+    width: 100%;
+  }
+  
+  .nav-link {
+    height: auto;
+    line-height: 40px;
+    padding: 10px;
+  }
+  
+  .subnav {
+    position: static;
+    display: block;
+    box-shadow: none;
+  }
+  
+  .language-section {
+    padding: 10px 0;
+  }
+}

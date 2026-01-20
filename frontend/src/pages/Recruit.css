@@ -1,0 +1,92 @@
+.recruit-page {
+  min-height: calc(100vh - 200px);
+  width: 100%;
+  min-width: 1300px;
+  background-color: rgb(255, 255, 255);
+}
+
+.recruit-loading {
+  text-align: center;
+  padding: 60px 20px;
+  font-size: 18px;
+  color: #666;
+  font-family: Tahoma, 'Noto Sans CJK', sans-serif;
+}
+
+.recruit-section {
+  padding: 60px 20px;
+  background-color: #fff;
+}
+
+.recruit-container {
+  width: 1300px;
+  margin: 0 auto;
+}
+
+.page-title {
+  font-family: 'Source Han Sans CN', 'Noto Sans CJK', Tahoma, sans-serif;
+  font-size: 36px;
+  font-weight: normal;
+  margin: 0 0 40px 0;
+  color: #333333;
+  text-align: center;
+}
+
+.recruit-content {
+  font-family: 'Source Han Sans CN', 'Noto Sans CJK', Tahoma, sans-serif;
+}
+
+.recruit-content > p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #000000;
+  margin: 0 0 40px 0;
+  text-align: left;
+}
+
+.recruit-list {
+  display: grid;
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.recruit-item {
+  background: #f9f9f9;
+  padding: 30px;
+  border-radius: 4px;
+  border-left: 4px solid #00a54f;
+}
+
+.recruit-item h3 {
+  font-family: 'Source Han Sans CN', 'Noto Sans CJK', Tahoma, sans-serif;
+  font-size: 22px;
+  font-weight: normal;
+  margin: 0 0 15px 0;
+  color: #333333;
+}
+
+.recruit-item p {
+  font-family: 'Source Han Sans CN', 'Noto Sans CJK', Tahoma, sans-serif;
+  font-size: 16px;
+  line-height: 1.8;
+  color: #666;
+  margin: 0;
+}
+
+@media (max-width: 1400px) {
+  .recruit-container {
+    width: 100%;
+    max-width: 1300px;
+    padding: 0 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .recruit-page {
+    min-width: auto;
+  }
+  
+  .page-title {
+    font-size: 28px;
+  }
+}
